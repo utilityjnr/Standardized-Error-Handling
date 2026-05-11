@@ -1,1 +1,0 @@
-A Rust/Axum backend that replaces scattered `Box<dyn Error>` and string errors with a centralized `StellarInsightsError` enum. Every handler returns a typed `Result`, and every error is automatically mapped to a consistent JSON response with a machine-readable code the frontend can act on.
